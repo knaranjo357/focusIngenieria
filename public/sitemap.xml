@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Home -->
+  <url>
+    <loc>https://focusingenieria.com/</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://focusingenieria.com/" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/en</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://focusingenieria.com/" />
+  </url>
+
+  <!-- Portafolio / Servicios -->
+  <url>
+    <loc>https://focusingenieria.com/servicios</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/servicios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/servicios" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/servicios/sac</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/servicios/sac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/servicios/sac" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/servicios/met</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/servicios/met" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/servicios/met" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/servicios/siac</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/servicios/siac" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/servicios/siac" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/servicios/uas</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/servicios/uas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/servicios/uas" />
+  </url>
+
+  <!-- Directorio de Soluciones -->
+  <url>
+    <loc>https://focusingenieria.com/soluciones</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones" />
+  </url>
+
+  <!-- 16 Soluciones Técnicas -->
+  <url>
+    <loc>https://focusingenieria.com/soluciones/videovigilancia-urbana</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/videovigilancia-urbana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/videovigilancia-urbana" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/videoanalitica-inteligencia-artificial</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/videoanalitica-inteligencia-artificial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/videoanalitica-inteligencia-artificial" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/centros-comando-control</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/centros-comando-control" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/centros-comando-control" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/control-acceso-biometrico</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/control-acceso-biometrico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/control-acceso-biometrico" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/zonas-wifi-publicas</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/zonas-wifi-publicas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/zonas-wifi-publicas" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/redes-fibra-optica</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/redes-fibra-optica" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/redes-fibra-optica" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/alumbrado-publico-inteligente</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/alumbrado-publico-inteligente" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/alumbrado-publico-inteligente" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/semaforizacion-inteligente</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/semaforizacion-inteligente" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/semaforizacion-inteligente" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/software-a-medida</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/software-a-medida" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/software-a-medida" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/integracion-sistemas</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/integracion-sistemas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/integracion-sistemas" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/soc-ciberseguridad</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/soc-ciberseguridad" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/soc-ciberseguridad" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/analitica-datos-inteligencia-artificial</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/analitica-datos-inteligencia-artificial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/analitica-datos-inteligencia-artificial" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/inspeccion-infraestructura-drones</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/inspeccion-infraestructura-drones" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/inspeccion-infraestructura-drones" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/termografia-aerea</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/termografia-aerea" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/termografia-aerea" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/fotogrametria-lidar</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/fotogrametria-lidar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/fotogrametria-lidar" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/soluciones/deteccion-sistemas-antidrones</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/soluciones/deteccion-sistemas-antidrones" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/soluciones/deteccion-sistemas-antidrones" />
+  </url>
+
+  <!-- Otras Páginas Institucionales -->
+  <url>
+    <loc>https://focusingenieria.com/proyectos</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/proyectos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/proyectos" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/nosotros</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/nosotros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/nosotros" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/noticias</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/noticias" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/noticias" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/empleo</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/empleo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/empleo" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/posventa</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/posventa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/posventa" />
+  </url>
+  <url>
+    <loc>https://focusingenieria.com/contacto</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://focusingenieria.com/en/contacto" />
+  </url>
+
+</urlset>

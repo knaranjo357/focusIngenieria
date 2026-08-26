@@ -19,6 +19,8 @@ const NoticiasIndex = lazy(() => import('./pages/Noticias/Index').then((module) 
 const Empleo = lazy(() => import('./pages/EmpleoV2').then((module) => ({ default: module.EmpleoV2 })));
 const Posventa = lazy(() => import('./pages/Posventa').then((module) => ({ default: module.Posventa })));
 const Contacto = lazy(() => import('./pages/ContactoV2').then((module) => ({ default: module.ContactoV2 })));
+const SolucionesIndex = lazy(() => import('./pages/SolucionesIndex').then((module) => ({ default: module.SolucionesIndex })));
+const SolutionLanding = lazy(() => import('./pages/SolutionLanding').then((module) => ({ default: module.SolutionLanding })));
 
 const PageLoader = () => (
   <div className="page-loader">
@@ -76,6 +78,8 @@ const AppContent = () => {
               <Route path="/noticias" element={<NoticiasIndex />} />
               <Route path="/empleo" element={<Empleo />} />
               <Route path="/posventa" element={<Posventa />} />
+              <Route path="/soluciones" element={<SolucionesIndex />} />
+              <Route path="/soluciones/:slug" element={<SolutionLanding />} />
               <Route path="/contacto" element={<Contacto />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
