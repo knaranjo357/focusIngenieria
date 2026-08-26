@@ -35,8 +35,7 @@ const Modal: React.FC<ModalProps> = ({ open, onClose, title, children, className
   const titleId = useId();
 
   // montar portal destino
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+  const mounted = typeof document !== 'undefined';
 
   // lock scroll robusto + evitar salto por scrollbar + restaurar foco/scroll
   useEffect(() => {

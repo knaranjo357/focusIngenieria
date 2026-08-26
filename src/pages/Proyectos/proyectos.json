@@ -7,23 +7,31 @@
     "unidad": "SAC",
     "industria": "Gobierno",
     "año": "2024",
-    "description": "Sistema integrado de videovigilancia con 150+ cámaras, analítica IA y centro de control unificado para reducción de delitos.",
-    "kpis": ["40% reducción delitos", "200+ operadores capacitados", "15 entidades integradas"],
-    "image": "https://focusingenieria.com/wp-content/uploads/2025/04/Captura-de-pantalla-2025-04-15-a-las-2.05.15-p.m.png",
+    "description": "Sistema integrado de videovigilancia con más de 150 cámaras, analítica de IA y un centro de control unificado para fortalecer la respuesta institucional.",
+    "challenge": "La operación dependía de fuentes de video y protocolos distribuidos, lo que limitaba la visibilidad conjunta y hacía más lenta la coordinación entre entidades.",
+    "solution": "Focus estructuró una arquitectura metropolitana que integra captura, transporte, gestión de video, analítica y operación dentro de un mismo modelo de servicio.",
+    "scope": [
+      "Diseño de cobertura y puntos críticos",
+      "Transporte sobre fibra y gestión de red",
+      "Integración de cámaras, VMS y analítica",
+      "Puesta en marcha y capacitación de operadores"
+    ],
+    "kpis": ["40% de reducción de delitos", "200+ operadores capacitados", "15 entidades integradas"],
+    "image": "/media/project-cameras.webp",
     "media": [
       {
         "type": "image",
-        "url": "https://images.pexels.com/photos/8566473/pexels-photo-8566473.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "caption": "Centro de monitoreo unificado"
+        "url": "/media/project-cameras.webp",
+        "caption": "Centro de monitoreo con fuentes de video integradas"
       },
       {
         "type": "image",
-        "url": "https://focusingenieria.com/wp-content/uploads/2025/08/Captura-de-pantalla-2025-08-20-a-las-5.00.36-p.m.png",
-        "caption": "Analítica en tiempo real"
+        "url": "/media/hero-projects.webp",
+        "caption": "Infraestructura desplegada para captura, transporte y operación"
       }
     ],
-    "tags": ["videovigilancia", "IA", "centro de control"],
-    "tecnologias": ["AXIS", "VMS", "Analytics", "Fibra óptica"],
+    "tags": ["videovigilancia", "inteligencia artificial", "centro de control"],
+    "tecnologias": ["Cámaras IP", "VMS", "Analítica de video", "Fibra óptica"],
     "sources": []
   },
   {
@@ -34,18 +42,26 @@
     "unidad": "MET",
     "industria": "Gobierno",
     "año": "2023",
-    "description": "Red WiFi gratuita en 15 puntos estratégicos con cobertura total y gestión centralizada para conectividad ciudadana.",
-    "kpis": ["15 puntos de acceso", "10,000 usuarios/mes", "99.5% disponibilidad"],
-    "image": "https://focusingenieria.com/wp-content/uploads/2025/08/Captura-de-pantalla-2025-08-20-a-las-5.00.36-p.m.png",
+    "description": "Red WiFi de acceso público en 15 puntos estratégicos, con gestión centralizada y capacidad para observar disponibilidad y uso.",
+    "challenge": "Los espacios públicos priorizados necesitaban conectividad estable y una operación central que permitiera administrar cobertura, capacidad y experiencia de acceso.",
+    "solution": "Se desplegó una red metropolitana con puntos de acceso administrados, backhaul de fibra y herramientas de control para operar el servicio desde una sola consola.",
+    "scope": [
+      "Estudio de sitio y diseño de radiofrecuencia",
+      "Backhaul y puntos de acceso administrados",
+      "Portal de acceso y políticas de uso",
+      "Monitoreo central de disponibilidad y capacidad"
+    ],
+    "kpis": ["15 puntos de acceso", "10.000 usuarios por mes", "99,5% de disponibilidad"],
+    "image": "/media/project-security.webp",
     "media": [
       {
         "type": "image",
-        "url": "https://images.pexels.com/photos/1181243/pexels-photo-1181243.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "caption": "Punto de acceso público"
+        "url": "/media/project-security.webp",
+        "caption": "Punto urbano de acceso público a internet"
       }
     ],
-    "tags": ["WiFi", "conectividad"],
-    "tecnologias": ["WiFi 6", "Controladora", "Backhaul fibra"],
+    "tags": ["WiFi público", "conectividad", "inclusión digital"],
+    "tecnologias": ["WiFi 6", "Controladora central", "Backhaul de fibra"],
     "sources": []
   },
   {
@@ -56,84 +72,116 @@
     "unidad": "SIAC",
     "industria": "Seguridad",
     "año": "2024",
-    "description": "Integración de sistemas de seguridad, emergencias y servicios públicos con dashboard en tiempo real.",
-    "kpis": ["3 dependencias unificadas", "50% mejora coordinación", "Dashboard tiempo real"],
-    "image": "https://images.pexels.com/photos/442150/pexels-photo-442150.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "description": "Integración de sistemas de seguridad, emergencias y servicios públicos mediante una vista operativa y geográfica en tiempo real.",
+    "challenge": "Las dependencias trabajaban con herramientas aisladas y sin una vista común de incidentes, recursos y protocolos de atención.",
+    "solution": "Se diseñó una capa de integración que reúne video, despacho, mapas y tableros para compartir contexto y coordinar decisiones desde un centro unificado.",
+    "scope": [
+      "Integración de fuentes de seguridad y emergencias",
+      "Tableros operativos y mapas GIS",
+      "Flujos de atención y escalamiento",
+      "Pruebas de interoperabilidad y formación"
+    ],
+    "kpis": ["3 dependencias unificadas", "50% de mejora en coordinación", "Tablero en tiempo real"],
+    "image": "/media/hero-projects.webp",
     "media": [
       {
         "type": "image",
-        "url": "https://focusingenieria.com/wp-content/uploads/2025/05/Giron-20-camaras.png",
-        "caption": "Sala C4 operativa"
+        "url": "/media/hero-projects.webp",
+        "caption": "Centro de comando y componentes de infraestructura urbana"
       }
     ],
     "tags": ["C4", "integración", "emergencias"],
-    "tecnologias": ["VMS", "CAD/AVL", "Mapas GIS"],
+    "tecnologias": ["VMS", "CAD / AVL", "Mapas GIS", "Tableros operativos"],
     "sources": []
   },
   {
     "id": 204,
     "slug": "alumbrado-led-giron",
-    "title": "Modernización alumbrado LED",
+    "title": "Modernización de alumbrado LED",
     "location": "Girón, Santander",
     "unidad": "MET",
-    "industria": "Utilities",
+    "industria": "Servicios públicos",
     "año": "2023",
-    "description": "Reemplazo completo a tecnología LED con telegestión inteligente y sensores adaptativos.",
-    "kpis": ["2,500 luminarias LED", "65% ahorro energético", "Telegestión 100%"],
-    "image": "https://focusingenieria.com/wp-content/uploads/2025/05/image.jpeg",
+    "description": "Renovación de alumbrado con tecnología LED, telegestión y sensores para mejorar eficiencia, visibilidad y mantenimiento.",
+    "challenge": "La infraestructura existente exigía alto consumo energético y ofrecía poca información para anticipar fallas o priorizar mantenimiento.",
+    "solution": "La modernización combinó luminarias eficientes, nodos de control y una plataforma de telegestión para observar cada activo y ajustar su operación.",
+    "scope": [
+      "Inventario y estudio fotométrico",
+      "Suministro e instalación de luminarias LED",
+      "Nodos NEMA / DALI y comunicaciones",
+      "Telegestión, puesta en marcha y pruebas"
+    ],
+    "kpis": ["2.500 luminarias LED", "65% de ahorro energético", "100% con telegestión"],
+    "image": "/media/project-city.webp",
     "media": [
       {
         "type": "image",
-        "url": "https://images.pexels.com/photos/248159/pexels-photo-248159.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "caption": "Luminarias LED en vía principal"
+        "url": "/media/project-city.webp",
+        "caption": "Intervención técnica sobre infraestructura urbana"
       }
     ],
-    "tags": ["LED", "eficiencia energética"],
-    "tecnologias": ["Telegestión", "NEMA", "DALI"],
+    "tags": ["LED", "eficiencia energética", "telegestión"],
+    "tecnologias": ["Telegestión", "NEMA", "DALI", "Sensores adaptativos"],
     "sources": []
   },
   {
     "id": 205,
     "slug": "inspeccion-drones-transmision",
-    "title": "Inspección líneas de transmisión",
+    "title": "Inspección de líneas de transmisión",
     "location": "Santander",
     "unidad": "UAS",
-    "industria": "Utilities",
+    "industria": "Servicios públicos",
     "año": "2024",
-    "description": "Monitoreo preventivo con drones especializados para infraestructura eléctrica crítica.",
-    "kpis": ["200km inspeccionados", "95% reducción tiempo", "0 incidentes seguridad"],
-    "image": "https://th.bing.com/th/id/OIP.1QnEQ-uLsuQ3z-CHQSayzwHaE8?w=230&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Monitoreo preventivo de infraestructura eléctrica mediante captura aérea, posicionamiento preciso y análisis de anomalías.",
+    "challenge": "La inspección de corredores extensos requería tiempo, exposición de personal en altura y una forma consistente de ubicar cada hallazgo.",
+    "solution": "Se estructuraron misiones UAS con captura georreferenciada y sensores especializados para documentar activos y priorizar intervenciones.",
+    "scope": [
+      "Planeación de misión y gestión operacional",
+      "Captura RGB, térmica y posicionamiento RTK",
+      "Clasificación de anomalías",
+      "Informe georreferenciado para mantenimiento"
+    ],
+    "kpis": ["200 km inspeccionados", "95% menos tiempo de inspección", "0 incidentes de seguridad"],
+    "image": "/media/project-wifi.jpg",
     "media": [
       {
         "type": "image",
-        "url": "https://images.pexels.com/photos/3952233/pexels-photo-3952233.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "caption": "Dron con sensor LiDAR"
+        "url": "/media/project-wifi.jpg",
+        "caption": "Inspección de infraestructura en altura"
       }
     ],
     "tags": ["drones", "LiDAR", "termografía"],
-    "tecnologias": ["RTK", "LiDAR", "FLIR"],
+    "tecnologias": ["RTK", "LiDAR", "Cámara térmica"],
     "sources": []
   },
   {
     "id": 206,
     "slug": "videoanalytica-ia-bucaramanga",
-    "title": "Plataforma de videoanalítica IA",
+    "title": "Plataforma de videoanalítica con IA",
     "location": "Bucaramanga, Santander",
     "unidad": "SIAC",
     "industria": "Seguridad",
     "año": "2024",
-    "description": "Sistema de inteligencia artificial para detección automática de incidentes en tiempo real.",
-    "kpis": ["95% precisión detección", "< 30s tiempo alerta", "200+ cámaras integradas"],
-    "image": "https://th.bing.com/th/id/OIP.rRLzGZXRfIW4nQf0EqmRswHaFj?w=202&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+    "description": "Plataforma de inteligencia artificial para detectar eventos, generar alertas y asistir a los operadores en tiempo real.",
+    "challenge": "El volumen de fuentes de video superaba la capacidad de revisión manual y hacía difícil identificar eventos relevantes con oportunidad.",
+    "solution": "La plataforma incorporó procesamiento en el borde, modelos de detección y reglas operativas conectadas con el VMS y los tableros del centro de control.",
+    "scope": [
+      "Definición de eventos y criterios de detección",
+      "Despliegue de procesamiento Edge y GPU",
+      "Integración de alertas con VMS",
+      "Calibración, pruebas y transferencia operativa"
+    ],
+    "kpis": ["95% de precisión en detección", "Alertas en menos de 30 segundos", "200+ cámaras integradas"],
+    "image": "/media/project-cameras.webp",
     "media": [
       {
         "type": "image",
-        "url": "https://images.pexels.com/photos/442150/pexels-photo-442150.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        "caption": "Panel de analítica de eventos"
+        "url": "/media/project-cameras.webp",
+        "caption": "Panel de monitoreo para análisis y gestión de eventos"
       }
     ],
-    "tags": ["IA", "detección de incidentes", "analítica"],
-    "tecnologias": ["ML", "Edge AI", "GPU"],
+    "tags": ["inteligencia artificial", "detección de incidentes", "analítica"],
+    "tecnologias": ["Aprendizaje automático", "Edge AI", "GPU", "VMS"],
     "sources": []
   }
 ]

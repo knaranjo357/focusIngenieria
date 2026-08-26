@@ -43,8 +43,7 @@ const Modal: React.FC<ModalProps> = ({ open, onClose, title, children, className
   const lastActive = useRef<HTMLElement | null>(null);
   const titleId = useId();
 
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+  const mounted = typeof document !== 'undefined';
 
   useEffect(() => {
     if (!open) return;

@@ -30,18 +30,18 @@ const contactMethods = [
     icon: Calendar,
     title: 'Reunión Virtual',
     description: 'Agenda una presentación personalizada',
-    contact: 'Calendly',
+    contact: 'Agenda con nuestro equipo',
     availability: 'Horarios flexibles',
-    action: '#agendar',
+    action: 'https://wa.me/573209802552?text=Hola%20Focus%20Ingenier%C3%ADa%2C%20quiero%20agendar%20una%20reuni%C3%B3n.',
     color: 'from-purple-500 to-pink-500',
   },
   {
     icon: Mail,
     title: 'Email Corporativo',
     description: 'Consultas detalladas por correo',
-    contact: 'info@focusingenieria.com',
+    contact: 'contacto@focusingenieria.com',
     availability: 'Respuesta en 24 horas',
-    action: 'mailto:info@focusingenieria.com?subject=Consulta%20desde%20la%20web&utm_source=web&utm_medium=contact',
+    action: 'mailto:contacto@focusingenieria.com?subject=Consulta%20desde%20la%20web',
     color: 'from-orange-500 to-rose-500',
   },
 ] as const;
@@ -49,22 +49,22 @@ const contactMethods = [
 const departments = [
   {
     name: 'Ventas y Proyectos',
-    email: 'ventas@focusingenieria.com',
+    email: 'contacto@focusingenieria.com',
     description: 'Cotizaciones, propuestas comerciales y nuevos proyectos',
   },
   {
     name: 'Soporte Técnico',
-    email: 'soporte@focusingenieria.com',
+    email: 'contacto@focusingenieria.com',
     description: 'Incidencias, mantenimiento y soporte posventa',
   },
   {
     name: 'Compras y Proveedores',
-    email: 'compras@focusingenieria.com',
+    email: 'contacto@focusingenieria.com',
     description: 'Proveedores, alianzas estratégicas y procurement',
   },
   {
     name: 'Recursos Humanos',
-    email: 'rrhh@focusingenieria.com',
+    email: 'contacto@focusingenieria.com',
     description: 'Vacantes, selección y gestión de talento',
   },
 ];
@@ -139,17 +139,26 @@ export const Contacto = () => {
     }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!canSubmit) return;
-    try {
-      setStatus('sending');
-      // TODO: Hook real endpoint here (fetch/axios). For now, demo delay:
-      await new Promise((r) => setTimeout(r, 900));
-      setStatus('ok');
-    } catch {
-      setStatus('error');
-    }
+
+    const subject = 'Consulta web · ' + formData.interes + ' · ' + formData.organizacion;
+    const body = [
+      'Nombre: ' + formData.nombre,
+      'Email: ' + formData.email,
+      'Teléfono: ' + formData.telefono,
+      'Organización: ' + formData.organizacion,
+      'Cargo: ' + (formData.cargo || 'No indicado'),
+      'Área de interés: ' + formData.interes,
+      '',
+      formData.mensaje,
+    ].join('\n');
+
+    setStatus('sending');
+    window.location.href =
+      'mailto:contacto@focusingenieria.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    setStatus('ok');
   };
 
   /* --------- JSON-LD (SEO) --------- */
@@ -420,17 +429,13 @@ export const Contacto = () => {
                         className="mt-1 rounded border-slate-300 text-cyan-600 focus:ring-cyan-500"
                       />
                       <label htmlFor="privacidad" className="text-sm text-slate-600 dark:text-slate-400">
-                        Acepto el tratamiento de mis datos personales de acuerdo con la{' '}
-                        <a href="/politicas/privacidad" className="text-cyan-600 dark:text-cyan-400 hover:underline">
-                          Política de Privacidad
-                        </a>{' '}
-                        para recibir información comercial y técnica de Focus Ingeniería.
+                        Autorizo el tratamiento de mis datos para que Focus Ingeniería responda esta consulta y me envíe información técnica relacionada.
                       </label>
                     </div>
 
                     <div id="form-status" className="min-h-[1.75rem] text-sm">
                       {status === 'ok' && (
-                        <p className="text-emerald-600 dark:text-emerald-400">¡Gracias! Recibimos tu mensaje 🎉</p>
+                        <p className="text-emerald-600 dark:text-emerald-400">Se abrió tu cliente de correo. Revisa y envía el mensaje para contactarnos.</p>
                       )}
                       {status === 'error' && (
                         <p className="text-rose-600 dark:text-rose-400">Algo salió mal. Intenta de nuevo.</p>
@@ -439,7 +444,7 @@ export const Contacto = () => {
 
                     <Button type="submit" size="lg" className="w-full" disabled={!canSubmit || disabled}>
                       <Send className="mr-2 h-5 w-5" />
-                      {status === 'sending' ? 'Enviando…' : 'Enviar Consulta'}
+                      {status === 'sending' ? 'Enviando…' : 'Preparar correo'}
                     </Button>
                   </form>
                 </CardContent>

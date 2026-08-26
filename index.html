@@ -1,72 +1,60 @@
 <!doctype html>
-<html lang="en">
+<html lang="es-CO">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#22d3ee" />
-    <title>Focus Ingeniería</title>
+    <meta name="theme-color" content="#f6f6f3" />
+    <meta name="description" content="Focus Ingeniería integra videovigilancia, control de acceso, fibra óptica, ciudades inteligentes, software, ciberseguridad, drones y centros de comando en Colombia." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:site_name" content="Focus Ingeniería" />
+    <meta property="og:title" content="Focus Ingeniería | Seguridad, conectividad y ciudades inteligentes" />
+    <meta property="og:description" content="Más de 22 años integrando tecnología para territorios e infraestructuras que no pueden detenerse." />
+    <meta property="og:url" content="https://focusingenieria.com/" />
+    <meta property="og:image" content="https://focusingenieria.com/media/hero-projects.webp" />
+    <meta property="og:image:alt" content="Proyectos tecnológicos de Focus Ingeniería" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Focus Ingeniería | Seguridad, conectividad y ciudades inteligentes" />
+    <meta name="twitter:description" content="Ingeniería colombiana para proteger, conectar y transformar operaciones críticas." />
+    <meta name="twitter:image" content="https://focusingenieria.com/media/hero-projects.webp" />
+    <link data-focus-seo="canonical" rel="canonical" href="https://focusingenieria.com/" />
+    <link data-focus-seo="alternate-es" rel="alternate" hreflang="es-CO" href="https://focusingenieria.com/" />
+    <link data-focus-seo="alternate-en" rel="alternate" hreflang="en" href="https://focusingenieria.com/en" />
+    <link data-focus-seo="alternate-default" rel="alternate" hreflang="x-default" href="https://focusingenieria.com/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <link rel="icon" type="image/svg+xml" href="/media/focus-mark.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <title>Focus Ingeniería | Seguridad, conectividad y ciudades inteligentes</title>
+    <script>
+      (() => {
+        try {
+          const isEnglish = location.pathname === '/en' || location.pathname.startsWith('/en/');
+          document.documentElement.lang = isEnglish ? 'en' : 'es-CO';
+          const saved = localStorage.getItem('focus-theme');
+          const theme = saved === 'dark' || saved === 'light' ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.classList.add(theme);
+        } catch (_) { document.documentElement.classList.add('light'); }
+      })();
+    </script>
+    <script id="focus-seo-jsonld" type="application/ld+json">
+      {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://focusingenieria.com/#organization","name":"Focus Ingeniería S.A.S.","alternateName":"Focus Ingeniería","url":"https://focusingenieria.com","logo":"https://focusingenieria.com/media/focus-logo-dark.png","foundingDate":"2003","email":"contacto@focusingenieria.com","telephone":"+57-320-980-2552","address":{"@type":"PostalAddress","streetAddress":"Calle 21 No. 18-16, Alarcón","addressLocality":"Bucaramanga","addressRegion":"Santander","addressCountry":"CO"}},{"@type":"WebSite","@id":"https://focusingenieria.com/#website","url":"https://focusingenieria.com","name":"Focus Ingeniería","alternateName":"Focus","publisher":{"@id":"https://focusingenieria.com/#organization"}}]}
+    </script>
     <style>
-      /* Prevent flash of unstyled content */
-      html, body {
-        background-color: #f8fafc !important;
-        margin: 0;
-        padding: 0;
-        overflow-x: hidden;
-      }
-      
-      @media (prefers-color-scheme: dark) {
-        html, body {
-          background-color: #0b1220 !important;
-        }
-      }
-      
-      /* Loading spinner */
-      .loading-spinner {
-        position: fixed;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        width: 24px;
-        height: 24px;
-        border: 2px solid #e5e7eb;
-        border-top: 2px solid #22d3ee;
-        border-radius: 50%;
-        animation: spin 1s linear infinite;
-        z-index: 9999;
-        opacity: 0;
-        animation: spin 1s linear infinite, fadeInSpinner 0.2s ease-out 0.3s forwards;
-      }
-      
-      @keyframes spin {
-        0% { transform: translate(-50%, -50%) rotate(0deg); }
-        100% { transform: translate(-50%, -50%) rotate(360deg); }
-      }
-      
-      @keyframes fadeInSpinner {
-        to { opacity: 1; }
-      }
-      
-      #root:not(:empty) + .loading-spinner {
-        display: none;
-      }
-
-      /* Optimize initial render */
-      #root {
-        min-height: 100vh;
-        background-color: #f8fafc;
-      }
-      
-      @media (prefers-color-scheme: dark) {
-        #root {
-          background-color: #0b1220;
-        }
-      }
+      html, body, #root { min-height: 100%; margin: 0; background: #f6f6f3; }
+      html.dark, html.dark body, html.dark #root { background: #050505; }
+      .app-loader { position: fixed; inset: 0; display: grid; place-items: center; background: #f6f6f3; z-index: 9999; }
+      html.dark .app-loader { background: #050505; }
+      .app-loader::after { content: ''; width: 30px; height: 30px; border: 2px solid rgba(127,127,127,.22); border-top-color: #ff6818; border-radius: 50%; animation: loader-spin .8s linear infinite; }
+      #root:not(:empty) + .app-loader { display: none; }
+      @keyframes loader-spin { to { transform: rotate(360deg); } }
     </style>
   </head>
   <body>
     <div id="root"></div>
-    <div class="loading-spinner"></div>
+    <div class="app-loader" aria-hidden="true"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

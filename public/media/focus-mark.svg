@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Focus Ingeniería</title>
+  <rect width="512" height="512" fill="#050505"/>
+  <circle cx="256" cy="256" r="184" fill="#ff6818"/>
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#f7f7f4" stroke-width="14"/>
+  <path d="M176 143h178v47H229v63h106v47H229v129h-53V143Z" fill="#f7f7f4"/>
+  <circle cx="421" cy="256" r="22" fill="#050505" stroke="#f7f7f4" stroke-width="12"/>
+</svg>

@@ -25,10 +25,10 @@ export const CTASection: React.FC<CTASectionProps> = ({
   phoneDisplay = '+57 320 980 2552',
   phoneHref = '+573209802552',
   whatsappNumber = '573209802552',
-  whatsappText = 'Hola AlliaSoft, quisiera más información sobre sus soluciones.',
+  whatsappText = 'Hola Focus Ingeniería, quisiera más información sobre sus soluciones.',
   ctaHref = '/contacto',
   ctaLabel = 'Solicitar consultoría gratuita',
-  email = 'contacto@alliasoft.com',
+  email = 'contacto@focusingenieria.com',
   scheduleHref = '/contacto',
   className,
 }) => {

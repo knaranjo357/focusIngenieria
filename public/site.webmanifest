@@ -1,0 +1,18 @@
+{
+  "name": "Focus Ingeniería",
+  "short_name": "Focus",
+  "description": "Integración de seguridad, conectividad, innovación digital y sistemas aéreos.",
+  "lang": "es-CO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f6f3",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/media/focus-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
